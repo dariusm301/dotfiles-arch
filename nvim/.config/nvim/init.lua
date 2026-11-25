@@ -25,6 +25,14 @@ vim.api.nvim_set_hl(0, "NeoTreeNormalNC", { bg = "NONE" })
 vim.api.nvim_set_hl(0, "NeoTreeEndOfBuffer", { bg = "NONE" })
 vim.api.nvim_set_hl(0, "NeoTreeWinSeparator", { fg = "#2c353f", bg = "NONE" })
 
+-- check if tree sitter cli exists
+if vim.fn.executable("tree-sitter") == 0 then
+    vim.notify(
+        "tree-sitter CLI is missing! Install it to use nvim-treesitter.",
+        vim.log.levels.WARN
+    )
+end
+
 -- venv 
 local venv_paths = { ".venv", "venv" }
 for _, dir in ipairs(venv_paths) do
