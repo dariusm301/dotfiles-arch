@@ -20,6 +20,8 @@ hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(terminal .. " --class yazi-fm -o background_opacity=0.60 -e " .. fileManager))
+hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({mode = "fullscreen" }))
+
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))

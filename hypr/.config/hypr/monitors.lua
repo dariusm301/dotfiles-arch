@@ -17,6 +17,7 @@ hl.monitor({
     mode     = "preferred",
     position = "1920x0",
     scale    = "1",
+    --  mirror = "eDP-1"
 })
 
 
@@ -31,7 +32,7 @@ hl.workspace_rule({
 hl.workspace_rule({ 
     workspace = 2, 
     monitor = "HDMI-A-1", 
-    default = true 
+    default = true,
 })
 
 ------------------

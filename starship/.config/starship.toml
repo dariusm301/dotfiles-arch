@@ -2,7 +2,7 @@
 
 format = """
 [\u2591\u2592\u2593](#282a2e)\
-[ \uf303 ](bg:#282a2e fg:#eaeaea)\
+$os\
 [\ue0b0](bg:#373b41 fg:#282a2e)\
 $directory\
 [\ue0b0](bg:#4f5661 fg:#373b41)\
@@ -24,6 +24,15 @@ $time\
 [\u2593\u2592\u2591](fg:#282a2e)"""
 
 add_newline = false
+
+[os]
+disabled = false
+style = "bg:#282a2e fg:#eaeaea"
+format = "[ $symbol ]($style)"
+
+[os.symbols]
+Arch = "\uf303"
+Ubuntu = "\uf31b"
 
 [directory]
 style = "bg:#373b41 fg:#eaeaea"
