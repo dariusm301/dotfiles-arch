@@ -1,0 +1,4 @@
+grimblast-git
+visual-studio-code-bin
+yay
+yay-debug
